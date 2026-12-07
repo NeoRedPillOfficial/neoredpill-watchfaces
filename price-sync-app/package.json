@@ -1,0 +1,13 @@
+{
+  "name": "nrp-price-sync",
+  "version": "1.0.0",
+  "description": "Companion app that feeds NEO/NRP prices to the NRP Mach watchface",
+  "main": "app.js",
+  "license": "MIT",
+  "devDependencies": {
+    "@zeppos/device-types": "^3.0.0"
+  },
+  "dependencies": {
+    "@zeppos/zml": "^0.0.27"
+  }
+}
